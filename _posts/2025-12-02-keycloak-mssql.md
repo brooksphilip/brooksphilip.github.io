@@ -7,8 +7,8 @@ categories: [keycloak, notes, helm]
 In order to get Keycloak working with MSSQL, you need to configure the Keycloak Helm chart to use the MSSQL database. Here's an example of how to do it:
 
 
-
-```bash:values.yaml
+### value.yaml
+```bash
 postgresql:
   enabled: false
 
