@@ -98,7 +98,7 @@ theme_mode: # [light | dark]
 cdn:
 
 # the avatar on sidebar, support local or CORS resources
-avatar: https://media.licdn.com/dms/image/v2/D5603AQFMGNQjcS6riQ/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1673128150307?e=1767830400&v=beta&t=8o8F_rCOncaQu9CjMYQiesbyDuCQYR9A-bjGCCFKfyw
+avatar: https://pub-784393b9a44642e698f0b75f733c8c6b.r2.dev/Phil-67.jpg
 
 # The URL of the site-wide social preview image used in SEO `og:image` meta tag.
 # It can be overridden by a customized `page.image` in front matter.
